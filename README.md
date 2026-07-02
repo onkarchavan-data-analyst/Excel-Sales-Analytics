@@ -1,320 +1,66 @@
-<div align="center">
+# 📊 AtliQ Hardwares – Sales & Finance Analytics
 
-# 📊 Excel Sales Data Analytics
-### Business Intelligence & Financial Performance Analysis using Microsoft Excel
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power_Query](https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+![Power_Pivot](https://img.shields.io/badge/Power_Pivot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-E8D500?style=for-the-badge)
 
-Transforming raw business data into meaningful insights through **Power Query, Pivot Tables, Data Modeling, and Financial Reporting.**
+## 📌 Sales Report
 
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-2F5597?style=for-the-badge)
-![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-0078D4?style=for-the-badge)
-![Business Analytics](https://img.shields.io/badge/Business%20Analytics-FFB000?style=for-the-badge)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-0052CC?style=for-the-badge)
+*   **Project objective:** Create a customer performance report and conduct a comprehensive comparison between market performance and sales targets[cite: 1].
+*   **Purpose of sales analytics:** Empower businesses to monitor and evaluate their sales activities and performance[cite: 1].
+*   **Importance of analyzing sales data:** Identify sales patterns and track key performance indicators (KPIs)[cite: 1].
+*   **Role of reports:** Determine effective customer discounts, facilitate negotiations with consumers, and identify potential business expansion opportunities in promising countries[cite: 1].
 
-</div>
+### 🔍 Key Sales Insights
+*   Total net sales grew exponentially from 87.5M in 2019 to 598.9M in 2021[cite: 2].
+*   Amazon emerged as a major revenue driver, generating 82.1M in net sales during 2021[cite: 2].
+*   Overall market performance fell short of 2021 targets, showing a negative variance of 9.17%[cite: 3].
+*   The total 2021 target shortfall amounted to -54.9M across all markets[cite: 3].
+*   India represented the highest volume market in 2021 with 161.3M in sales[cite: 3].
 
----
+![Customer Performance Report Placeholder](docs/images/customer_performance_report.png)
+<img width="562" height="966" alt="image" src="https://github.com/user-attachments/assets/f4e2eb8e-70f6-4e51-9f96-b81aba0d0d8a" />
+<img width="611" height="660" alt="image" src="https://github.com/user-attachments/assets/53f0236c-68a0-41be-b073-2001e89f8a48" />
 
-# 📖 Executive Summary
-
-Data alone has little value until it answers business questions.
-
-This project demonstrates how Microsoft Excel can be used as a Business Intelligence tool to analyze sales and financial performance for **AtliQ Hardwares**, a global consumer electronics company.
-
-Using **Power Query** for data transformation and **Pivot Tables** for analysis, the project converts raw transactional data into interactive reports that provide insights into customer performance, market trends, profitability, and sales target achievement.
-
-The objective was not simply to create reports but to build a structured analytical solution that supports data-driven decision making.
-
----
-
-# 🎯 Business Problem
-
-Management wanted to answer several important business questions:
-
-- Which customers contribute the highest revenue?
-- Which markets failed to achieve their annual sales targets?
-- How has revenue changed across fiscal years?
-- Which markets generate the highest Gross Margin?
-- Is profitability improving alongside revenue growth?
-- Which business segments require management attention?
-
-Without structured reporting, answering these questions manually is time-consuming and prone to errors.
 
 ---
 
-# 🚀 Project Objectives
+## 📌 Finance Report
 
-- Transform raw sales data into an analysis-ready format
-- Build reusable reports using Pivot Tables
-- Analyze customer and market performance
-- Compare sales against annual targets
-- Evaluate financial performance through Profit & Loss statements
-- Deliver interactive reports for business decision-making
+*   **Project objective:** Create Profit and Loss (P&L) reports by Fiscal Year, Months, and Markets[cite: 1].
+*   **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders[cite: 1].
+*   **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting[cite: 1].
+*   **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook[cite: 1].
 
----
+### 🔍 Key Financial Insights
+*   Net sales experienced a massive 204.5% increase when comparing 2021 to 2020[cite: 4].
+*   Despite revenue growth, the overall Gross Margin percentage declined from 41.4% in 2019 to 36.4% in 2021[cite: 4].
+*   When evaluating markets in USD, India generated 161.26M in net sales but operated at a lower Gross Margin of 32.0%[cite: 5].
+*   Newzealand proved to be a highly profitable market, operating at a 48.2% Gross Margin[cite: 5].
+*   Monthly P&L data reveals a severe drop in net sales to 2.1M in March 2020, followed by a strong recovery peaking at 78.1M in December 2020[cite: 6].
 
-# 🛠 Tools & Technologies
+![P&L by Markets Report Placeholder](docs/images/pnl_by_markets_report.png)
+<img width="722" height="865" alt="image" src="https://github.com/user-attachments/assets/2ec22f85-7af8-4119-a338-03b77f57a037" />
 
-| Tool | Purpose |
-|------|---------|
-| Microsoft Excel | Data Analysis |
-| Power Query | Data Cleaning & Transformation |
-| Pivot Tables | Interactive Reporting |
-| Conditional Formatting | Data Visualization |
-| Slicers | Dynamic Filtering |
-| Structured Tables | Data Organization |
 
 ---
 
-# 📂 Dataset Overview
+## 🛠️ Technical Skills
+*   Proficiency in ETL methodology (Extract, Transform, Load)[cite: 1].
+*   Skills to generate a date table using Power Query[cite: 1].
+*   Ability to derive fiscal months and quarters[cite: 1].
+*   Establishing data model relationships with Power Pivot[cite: 1].
+*   Proficiency in incorporating supplementary data into an existing data model[cite: 1].
+*   Utilizing DAX to create calculated columns[cite: 1].
 
-The project analyzes sales data across multiple business dimensions.
-
-### Dataset Includes
-
-- Customers
-- Markets
-- Regions
-- Divisions
-- Fiscal Years
-- Monthly Sales
-- Net Sales
-- Cost of Goods Sold (COGS)
-- Gross Margin
-- Gross Margin %
-- Sales Targets
+## 🧠 Soft Skills
+*   Refined understanding of Sales & Finance Reports[cite: 1].
+*   Designing user-centric reports with empathy in mind[cite: 1].
+*   Optimization of report generation through meticulous fine-tuning[cite: 1].
+*   Developing a systematic approach to devising a report building plan[cite: 1].
 
 ---
 
-# ⚙️ Project Workflow
-
-```text
-Raw Business Data
-        │
-        ▼
-Power Query
-(Data Cleaning & Transformation)
-        │
-        ▼
-Structured Excel Tables
-        │
-        ▼
-Pivot Tables
-        │
-        ▼
-Interactive Business Reports
-        │
-        ▼
-Business Insights & Decision Making
-```
-
----
-
-# 📊 Reports Developed
-
-## 1️⃣ Customer Performance Report
-
-This report evaluates customer-wise sales performance across multiple fiscal years.
-
-### Analysis Includes
-
-- Net Sales
-- Customer Growth
-- Year-over-Year Comparison
-- High Performing Customers
-- Low Performing Customers
-
----
-
-## 2️⃣ Market Performance vs Target
-
-Compares actual market performance against annual targets.
-
-### Analysis Includes
-
-- Sales by Country
-- Target Achievement
-- Performance Gap
-- Underperforming Markets
-
----
-
-## 3️⃣ Profit & Loss by Fiscal Year
-
-Provides an overall financial summary.
-
-### KPIs
-
-- Net Sales
-- COGS
-- Gross Margin
-- Gross Margin %
-
----
-
-## 4️⃣ Profit & Loss by Market
-
-Compares profitability across countries.
-
-### KPIs
-
-- Revenue
-- Gross Profit
-- Gross Margin %
-- Market Comparison
-
----
-
-## 5️⃣ Monthly Profit & Loss Analysis
-
-Tracks monthly and quarterly business performance.
-
-### Analysis Includes
-
-- Monthly Revenue
-- Quarterly Trends
-- Fiscal Year Comparison
-- Profitability Trends
-
----
-
-# 📈 Key Performance Indicators (KPIs)
-
-- Net Sales
-- Gross Margin
-- Gross Margin %
-- COGS
-- Sales Growth
-- Target Achievement %
-- Year-over-Year Growth
-
----
-
-# 💡 Key Insights
-
-Based on the reports:
-
-- Sales increased significantly from FY2019 to FY2021.
-- India contributed the highest sales among all markets.
-- Several countries narrowly missed annual sales targets.
-- Gross Margin percentage declined slightly despite higher sales, indicating rising costs.
-- Customer performance varied considerably, highlighting opportunities for focused sales strategies.
-
----
-
-# ✨ Excel Skills Demonstrated
-
-✅ Power Query
-
-✅ Data Cleaning
-
-✅ Data Transformation
-
-✅ Structured Tables
-
-✅ Pivot Tables
-
-✅ Pivot Charts
-
-✅ Conditional Formatting
-
-✅ Financial Reporting
-
-✅ Sales Analytics
-
-✅ Business Analytics
-
-✅ Dashboard Development
-
----
-
-# 📸 Dashboard Preview
-
-> Add screenshots of each report here.
-
-Example:
-
-```
-Images/
-│
-├── Customer Performance.png
-├── Market Performance.png
-├── P&L Fiscal Year.png
-├── P&L Market.png
-└── Monthly P&L.png
-```
-
----
-
-# 📁 Project Structure
-
-```
-Excel-Sales-Data-Analytics
-│
-├── Data
-│   └── Raw Dataset.xlsx
-│
-├── Reports
-│   ├── Customer Performance Report.pdf
-│   ├── Market Performance vs Target Report.pdf
-│   ├── P&L Statement by Fiscal Year.pdf
-│   ├── P&L Statement by Markets.pdf
-│   └── P&L Statement by Months.pdf
-│
-├── Images
-│
-├── Excel Workbook.xlsx
-│
-└── README.md
-```
-
----
-
-# ▶️ How to Use
-
-1. Download or clone the repository.
-2. Open the Excel workbook.
-3. Refresh Power Query if required.
-4. Navigate through report sheets.
-5. Use slicers to filter data dynamically.
-6. Explore customer, market, and financial performance.
-
----
-
-# 🎓 What I Learned
-
-This project strengthened my understanding of:
-
-- Business Intelligence using Excel
-- Data Transformation with Power Query
-- Financial Statement Analysis
-- Sales Performance Reporting
-- KPI Design
-- Interactive Reporting
-- Analytical Thinking
-- Business Decision Support
-
----
-
-# 👨‍💻 Author
-
-## **Onkar Chavan**
-
-Aspiring **Data Analyst** passionate about solving business problems using data.
-
-### Skills
-
-- Microsoft Excel
-- SQL
-- Power BI
-- Python
-- Data Analytics
-- Business Analytics
-
----
-
-# ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-It motivates me to continue building data analytics projects.
+## 👨‍💼 About the Author
+Transitioning from a postgraduate foundation in organic chemistry into business management and banking, I bring a highly analytical, precision-driven approach to financial data. I specialize in leveraging data to bridge the gap between raw metrics and high-level strategic planning, ensuring organizations can identify bottlenecks, track key performance indicators, and optimize for long-term growth.
